@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anime Finder | Discover</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js">
+    </script>
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js">
+    </script>
+
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="logo">Anime Finder</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Discover Anime</h2>
+
+        <form id="searchForm">
+
+            <input
+                type="text"
+                id="animeSearch"
+                placeholder="Search anime..."
+                aria-label="Anime title"
+                maxlength="80"
+            >
+
+            <select id="genre" aria-label="Genre">
+                <option value="">All Genres</option>
+                <option value="1">Action</option>
+                <option value="2">Adventure</option>
+                <option value="4">Comedy</option>
+                <option value="8">Drama</option>
+                <option value="10">Fantasy</option>
+                <option value="22">Romance</option>
+                <option value="24">Sci-Fi</option>
+                <option value="30">Sports</option>
+            </select>
+
+            <select id="rating" aria-label="Minimum rating">
+                <option value="">All Ratings</option>
+                <option value="6">6 and above</option>
+                <option value="7">7 and above</option>
+                <option value="8">8 and above</option>
+                <option value="9">9 and above</option>
+            </select>
+
+            <select id="animeType" aria-label="Anime type">
+                <option value="">All Types</option>
+                <option value="tv">TV Series</option>
+                <option value="movie">Movie</option>
+                <option value="ova">OVA</option>
+                <option value="special">Special</option>
+            </select>
+
+            <button type="submit" id="searchButton">
+                Search Anime
+            </button>
+
+        </form>
+
+        <p id="loadingMessage" role="status"></p>
+
+        <section id="animeResults"></section>
+
+        <section class="chart-section">
+            <h2>Anime Rating Comparison</h2>
+
+            <div class="chart-container">
+                <canvas id="animeChart"></canvas>
+            </div>
+        </section>
+
+        <section class="favorites-section">
+
+            <h2>Shared Watchlist</h2>
+
+            <p>
+                Anime saved here will be visible to everyone
+                using this application.
+            </p>
+
+            <p id="favoriteMessage" role="status"></p>
+
+            <div id="favoritesList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Anime Finder | INST377 Final Project</p>
+    </footer>
+
+</body>
+
+</html>

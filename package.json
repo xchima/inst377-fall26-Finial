@@ -1,0 +1,19 @@
+{
+    "name": "anime-finder",
+    "version": "1.0.0",
+    "description": "INST377 Anime Recommendation Application",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js",
+        "test": "node --check server.js && node --check public/script.js"
+    },
+    "engines": {
+        "node": "22.x"
+    },
+    "dependencies": {
+        "express": "^4.21.2",
+        "dotenv": "^16.4.7",
+        "@supabase/supabase-js": "^2.49.1"
+    }
+}

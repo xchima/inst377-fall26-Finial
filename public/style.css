@@ -1,0 +1,326 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #10101b;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #191929;
+    border-bottom: 1px solid #343447;
+}
+
+.logo {
+    color: #ff6b57;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff6b57;
+}
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+    flex: 1;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+p {
+    color: #c9c9d8;
+}
+
+/* Home page */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #252541,
+        #48295b,
+        #943b54
+    );
+
+    padding: 100px 30px;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+.hero h2 {
+    font-size: 54px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button,
+button {
+    display: inline-block;
+    background-color: #ff6b57;
+    color: #15151c;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover,
+button:hover {
+    background-color: #ff9788;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: #1d1d30;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #343447;
+}
+
+.feature-card h3 {
+    color: #ff806e;
+    margin-bottom: 15px;
+}
+
+/* Search section */
+
+#searchForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input,
+select {
+    flex: 1;
+    min-width: 150px;
+    padding: 14px;
+    background-color: #222237;
+    border: 1px solid #454560;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #bbbaca;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #ff6b57;
+}
+
+/* Anime results */
+
+#animeResults {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.anime-card {
+    background-color: #1d1d30;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 15px;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #343447;
+}
+
+.anime-card:hover {
+    transform: translateY(-5px);
+}
+
+.anime-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.anime-card h3 {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.anime-card p {
+    margin-bottom: 10px;
+}
+
+.anime-card button {
+    width: 100%;
+    margin-top: auto;
+}
+
+.rating {
+    color: #ffcc4d;
+    font-weight: bold;
+}
+
+/* Chart */
+
+.chart-section {
+    background-color: #1d1d30;
+    margin-top: 50px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.chart-container {
+    position: relative;
+    height: 400px;
+}
+
+/* Favorites */
+
+.favorites-section {
+    margin-top: 50px;
+}
+
+.favorite-item {
+    background-color: #222237;
+    padding: 18px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #ff6b57;
+}
+
+/* About page */
+
+.about-section {
+    background-color: #1d1d30;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.about-section h2 {
+    color: #ff806e;
+    margin-top: 25px;
+}
+
+.about-section ul,
+.about-section ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.about-section li {
+    margin-bottom: 10px;
+}
+
+.about-section a {
+    color: #ff9587;
+}
+
+#loadingMessage,
+#favoriteMessage {
+    margin: 20px 0;
+    color: #ffbc81;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background-color: #191929;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    #searchForm {
+        flex-direction: column;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .about-section {
+        padding: 20px;
+    }
+
+    .chart-section {
+        padding: 15px;
+    }
+}
