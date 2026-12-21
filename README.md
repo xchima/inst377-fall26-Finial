@@ -91,3 +91,7 @@ Saves an anime ID and title to Supabase.
 
 
 ALso may make changes if api struggles
+
+My website
+
+https://animefinder-chima.vercel.app/about.html
